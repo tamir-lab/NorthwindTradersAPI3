@@ -23,7 +23,7 @@ public class JdbcCategoryDao implements ICategoryDao {
     @Override
     public List<Category> getAll() {
         List<Category> categories = new ArrayList<>();
-        String sql = "SELECT * FROM Categorys";
+        String sql = "SELECT * FROM Categories";
 
         try (Connection connection = dataSource.getConnection();
              PreparedStatement statement = connection.prepareStatement(sql);
